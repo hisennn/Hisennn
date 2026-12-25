@@ -2,7 +2,7 @@
 
 I'm **Gabriel**.
 
-Full stack developer who builds and maintains websites, applications, and internal systems for businesses and professionals. My work covers user interfaces, database management, integration, and deployment.
+Full stack developer.
 
 **Skills:**
 
